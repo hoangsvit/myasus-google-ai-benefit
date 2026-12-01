@@ -22,13 +22,100 @@ This repository contains a Markdown-based agent skill, not a standalone applicat
 Clone the repository:
 
 ```bash
-git clone https://github.com/hoangsvit/asus-redeem-skill.git
-cd asus-redeem-skill
+git clone https://github.com/hoangsvit/myasus-google-ai-benefit.git
+cd myasus-google-ai-benefit
 ```
 
 Load [SKILL.md](SKILL.md) into an AI assistant that supports agent skills or custom instructions. For skill-compatible agents, place the skill in the appropriate skills directory using `myasus-google-ai-benefit` as its directory name. Installation paths and browsing capabilities depend on your agent.
 
 For assistants without native skill support, provide the contents of SKILL.md as instructions. Web access is needed to retrieve current promotion information. Interactive verification and final redemption may require manual action.
+
+## Supported agents
+
+This skill uses the portable [Agent Skills specification](https://agentskills.io/). The following agents are installation targets documented by the [Vercel Skills CLI](https://github.com/vercel-labs/skills/blob/main/docs/agents.md). Runtime compatibility with this particular skill has not been independently tested on every agent.
+
+### Quick installation
+
+Install Node.js 22.20 or later for the current Skills CLI, then run:
+
+```bash
+npx skills add hoangsvit/myasus-google-ai-benefit
+```
+
+Select your agent when prompted. To install globally for a specific agent:
+
+```bash
+npx skills add hoangsvit/myasus-google-ai-benefit --agent codex -g
+```
+
+### Agent-specific installation
+
+| AI agent | Global installation command |
+| --- | --- |
+| OpenAI Codex | `npx skills add hoangsvit/myasus-google-ai-benefit -a codex -g` |
+| Claude Code | `npx skills add hoangsvit/myasus-google-ai-benefit -a claude-code -g` |
+| Cursor | `npx skills add hoangsvit/myasus-google-ai-benefit -a cursor -g` |
+| GitHub Copilot | `npx skills add hoangsvit/myasus-google-ai-benefit -a github-copilot -g` |
+| Gemini CLI | `npx skills add hoangsvit/myasus-google-ai-benefit -a gemini-cli -g` |
+| Google Antigravity | `npx skills add hoangsvit/myasus-google-ai-benefit -a antigravity -g` |
+| Antigravity CLI | `npx skills add hoangsvit/myasus-google-ai-benefit -a antigravity-cli -g` |
+| OpenCode | `npx skills add hoangsvit/myasus-google-ai-benefit -a opencode -g` |
+| OpenClaw | `npx skills add hoangsvit/myasus-google-ai-benefit -a openclaw -g` |
+| Cline | `npx skills add hoangsvit/myasus-google-ai-benefit -a cline -g` |
+| Roo Code | `npx skills add hoangsvit/myasus-google-ai-benefit -a roo -g` |
+| Windsurf | `npx skills add hoangsvit/myasus-google-ai-benefit -a windsurf -g` |
+| Kiro CLI | `npx skills add hoangsvit/myasus-google-ai-benefit -a kiro-cli -g` |
+| Kimi Code CLI | `npx skills add hoangsvit/myasus-google-ai-benefit -a kimi-code-cli -g` |
+| Warp | `npx skills add hoangsvit/myasus-google-ai-benefit -a warp -g` |
+| Amp | `npx skills add hoangsvit/myasus-google-ai-benefit -a amp -g` |
+| Replit | `npx skills add hoangsvit/myasus-google-ai-benefit -a replit -g` |
+| Continue | `npx skills add hoangsvit/myasus-google-ai-benefit -a continue -g` |
+| Trae | `npx skills add hoangsvit/myasus-google-ai-benefit -a trae -g` |
+| Qoder | `npx skills add hoangsvit/myasus-google-ai-benefit -a qoder -g` |
+| Zed | `npx skills add hoangsvit/myasus-google-ai-benefit -a zed -g` |
+| Goose | `npx skills add hoangsvit/myasus-google-ai-benefit -a goose -g` |
+| Droid | `npx skills add hoangsvit/myasus-google-ai-benefit -a droid -g` |
+| Qwen Code | `npx skills add hoangsvit/myasus-google-ai-benefit -a qwen-code -g` |
+| OpenHands | `npx skills add hoangsvit/myasus-google-ai-benefit -a openhands -g` |
+| Kilo Code | `npx skills add hoangsvit/myasus-google-ai-benefit -a kilo -g` |
+| Mistral Vibe | `npx skills add hoangsvit/myasus-google-ai-benefit -a mistral-vibe -g` |
+| Grok Build | `npx skills add hoangsvit/myasus-google-ai-benefit -a grok -g` |
+| Hermes Agent | `npx skills add hoangsvit/myasus-google-ai-benefit -a hermes-agent -g` |
+| Devin for Terminal | `npx skills add hoangsvit/myasus-google-ai-benefit -a devin -g` |
+
+For additional agents and their installation paths, see the [upstream supported-agent directory](https://github.com/vercel-labs/skills/blob/main/docs/agents.md).
+
+### Manual usage on web assistants
+
+| Platform | Usage |
+| --- | --- |
+| ChatGPT | Upload SKILL.md and ask the assistant to follow it. |
+| Claude | Import as a custom skill where supported, or provide SKILL.md as instructions. |
+| Gemini | Add the skill instructions to a Gem or provide SKILL.md in a conversation. |
+| Other assistants | Load SKILL.md as custom instructions or context. |
+
+These manual methods do not require Skills CLI. Native skill support varies by platform and account.
+
+### Manage the skill
+
+```bash
+# Preview available skills
+npx skills add hoangsvit/myasus-google-ai-benefit --list
+
+# List installed skills
+npx skills list
+
+# Check for updates
+npx skills check
+
+# Update installed skills
+npx skills update
+
+# Remove the skill
+npx skills remove myasus-google-ai-benefit
+```
+
+Installation does not guarantee full execution: the agent needs access to current official web sources, and some verification and redemption steps require manual user interaction.
 
 ## Example prompts
 
@@ -77,7 +164,7 @@ A model match or a successful ASUS eligibility check does not guarantee Google a
 ## Repository structure
 
 ```text
-asus-redeem-skill/
+myasus-google-ai-benefit/
 ├── README.md
 └── SKILL.md
 ```
@@ -98,7 +185,7 @@ This is an independent community project and is not affiliated with ASUS or Goog
 
 ## Support and contributions
 
-- [Report an issue](https://github.com/hoangsvit/asus-redeem-skill/issues)
+- [Report an issue](https://github.com/hoangsvit/myasus-google-ai-benefit/issues)
 - [Telegram community](https://t.me/eplus_news)
 
 When reporting an issue, include the model, region, observed behavior, and relevant official source. Mask personal information and device identifiers.
